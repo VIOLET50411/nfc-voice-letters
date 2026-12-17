@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="暖色落日示例插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2cba0" />
+      <stop offset="48%" stop-color="#f7b685" />
+      <stop offset="100%" stop-color="#e78c73" />
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#fff7de" stop-opacity="0.98" />
+      <stop offset="45%" stop-color="#ffe1a8" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#f7b685" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b56c5b" />
+      <stop offset="100%" stop-color="#7c473e" />
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b3e36" />
+      <stop offset="100%" stop-color="#3f2520" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#sky)" />
+  <circle cx="320" cy="245" r="165" fill="url(#sun)" />
+  <circle cx="320" cy="245" r="54" fill="#fff4d6" opacity="0.92" />
+
+  <!-- 柔云 -->
+  <g fill="#fff2dc" opacity="0.34">
+    <ellipse cx="145" cy="128" rx="76" ry="18" />
+    <ellipse cx="185" cy="122" rx="48" ry="14" />
+    <ellipse cx="500" cy="148" rx="84" ry="17" />
+    <ellipse cx="460" cy="142" rx="46" ry="13" />
+  </g>
+
+  <!-- 远山与水面光晕 -->
+  <path d="M0 322 Q150 264 318 308 T640 296 L640 480 L0 480 Z" fill="url(#hillBack)" opacity="0.88" />
+  <path d="M0 368 Q190 322 390 356 T640 342 L640 480 L0 480 Z" fill="url(#hillFront)" />
+
+  <!-- 并肩看落日的两人剪影 -->
+  <g fill="#2d1b18">
+    <!-- 左边人物 -->
+    <circle cx="294" cy="322" r="13" />
+    <path d="M277 378 C277 348 282 337 294 337 C306 337 312 349 312 378 Z" />
+    <!-- 右边人物（微微靠肩） -->
+    <circle cx="326" cy="327" r="12" />
+    <path d="M311 378 C311 352 316 341 327 341 C338 341 343 352 343 378 Z" />
+  </g>
+
+  <!-- 漂浮的暖金色光点 -->
+  <g fill="#fff5d9" opacity="0.72">
+    <circle cx="116" cy="212" r="3" />
+    <circle cx="220" cy="176" r="2.2" />
+    <circle cx="432" cy="198" r="2.8" />
+    <circle cx="524" cy="236" r="2" />
+    <circle cx="384" cy="140" r="2.2" />
+  </g>
+
+  <!-- 底部水印提示：替换成你们的真实合影 -->
+  <text x="320" y="446" text-anchor="middle" fill="#f7e2ca" font-family="serif" font-size="14" letter-spacing="3" opacity="0.75">
+    示例插画 · 可在 public/media/ 替换为你们的合影
+  </text>
+</svg>

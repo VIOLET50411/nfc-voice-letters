@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#efe5d3" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>给你的有声信箱</title>
+  <link rel="preconnect" href="https://fonts.loli.net" />
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin />
+  <link
+    href="https://fonts.loli.net/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link
+      href="https://fonts.loli.net/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </noscript>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="desk-dots" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="sun-beams" aria-hidden="true"></div>
+  <div class="warm-glow warm-glow-top" aria-hidden="true"></div>
+  <div class="warm-glow warm-glow-bottom" aria-hidden="true"></div>
+  <div class="warm-glow warm-glow-center" aria-hidden="true"></div>
+
+  <!-- 信箱页面专属暖心插画氛围背景（纯装饰，不遮挡文字） -->
+  <div class="mailbox-backdrop" aria-hidden="true">
+    <!-- 左上角：柔光干花枝叶 -->
+    <svg class="deco-botanical deco-top-left" viewBox="0 0 220 220" fill="none">
+      <path d="M18 195 C42 135, 78 88, 148 34" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M52 136 C30 124, 24 102, 34 86 C52 94, 62 114, 52 136 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.1" />
+      <path d="M74 108 C94 114, 114 106, 124 90 C104 82, 84 90, 74 108 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.1" />
+      <path d="M92 84 C74 70, 70 50, 82 36 C98 46, 104 66, 92 84 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.1" />
+      <path d="M116 62 C136 66, 154 58, 164 44 C146 38, 128 46, 116 62 Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.1" />
+      <circle cx="156" cy="28" r="3" fill="currentColor" fill-opacity="0.35" />
+      <circle cx="44" cy="64" r="2.2" fill="currentColor" fill-opacity="0.3" />
+      <path d="M174 78 L177 86 L185 89 L177 92 L174 100 L171 92 L163 89 L171 86 Z" fill="currentColor" fill-opacity="0.28" />
+    </svg>
+
+    <!-- 右下角：复古航空邮戳与纸飞机轨迹 -->
+    <svg class="deco-postage deco-bottom-right" viewBox="0 0 260 260" fill="none">
+      <circle cx="186" cy="186" r="54" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 4" />
+      <circle cx="186" cy="186" r="42" stroke="currentColor" stroke-width="1" opacity="0.7" />
+      <path d="M112 174 Q124 168 136 174 T160 174" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+      <path d="M112 186 Q124 180 136 186 T160 186" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+      <path d="M112 198 Q124 192 136 198 T160 198" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+      <!-- 虚线飞行轨迹与小纸飞机 -->
+      <path d="M24 228 C58 170, 92 142, 134 114 C160 96, 184 74, 204 42" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 6" stroke-linecap="round" opacity="0.6" />
+      <path d="M214 26 L192 40 L203 44 L208 55 Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+      <path d="M68 110 L70.5 117 L77.5 119.5 L70.5 122 L68 129 L65.5 122 L58.5 119.5 L65.5 117 Z" fill="currentColor" fill-opacity="0.26" />
+    </svg>
+
+    <!-- 左下角：柔美小信封与花瓣剪影 -->
+    <svg class="deco-botanical deco-bottom-left" viewBox="0 0 200 200" fill="none">
+      <path d="M18 158 C56 152, 92 130, 128 96" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+      <path d="M52 146 C42 126, 48 108, 62 100 C70 116, 66 134, 52 146 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.1" />
+      <path d="M84 128 C102 134, 120 128, 130 116 C114 108, 96 114, 84 128 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.1" />
+      <circle cx="136" cy="88" r="2.8" fill="currentColor" fill-opacity="0.32" />
+      <circle cx="96" cy="80" r="2" fill="currentColor" fill-opacity="0.25" />
+    </svg>
+
+    <!-- 漂浮的暖金色浮尘光斑 -->
+    <div class="bokeh-layer">
+      <span class="bokeh b1"></span>
+      <span class="bokeh b2"></span>
+      <span class="bokeh b3"></span>
+      <span class="bokeh b4"></span>
+      <span class="bokeh b5"></span>
+      <span class="bokeh b6"></span>
+    </div>
+  </div>
+
+  <main class="app-shell" id="appShell">
+    <!-- 顶部轻巧导航栏（解锁后显示） -->
+    <header class="top-bar hidden" id="topBar">
+      <button type="button" class="back-mailbox-btn hidden" id="backMailboxBtn" aria-label="返回信箱">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>返回信箱</span>
+      </button>
+      <div class="top-actions">
+        <button
+          type="button"
+          class="icon-lock-btn hidden"
+          id="relockBtn"
+          title="重新锁上信箱"
+          aria-label="重新锁上信箱"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="9" rx="2"></rect>
+            <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 加载态 -->
+    <section class="view-panel" id="loadingView" aria-live="polite">
+      <div class="loading-card">
+        <div class="loading-seal" aria-hidden="true">
+          <img class="wax-seal-img" src="./assets/wax-seal-rose.png" alt="" />
+        </div>
+        <p class="loading-text">正在轻轻展开信笺…</p>
+      </div>
+    </section>
+
+    <!-- 1. 纪念日暗号锁视图 -->
+    <section class="view-panel hidden" id="lockView">
+      <div class="lock-card">
+        <div class="lock-ornament" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="10" rx="2.5"></rect>
+            <path d="M8 11V7.5a4 4 0 0 1 8 0V11"></path>
+            <circle cx="12" cy="16" r="1.3" fill="currentColor"></circle>
+          </svg>
+        </div>
+
+        <h1 class="lock-title" id="lockMailboxTitle">给你的有声信箱</h1>
+
+        <div class="pin-dots" id="pinDots" role="status" aria-label="已输入暗号位数"></div>
+        <p class="lock-error" id="lockError" role="alert"></p>
+
+        <div class="keypad" id="keypad" aria-label="数字暗号键盘">
+          <button type="button" class="key-btn" data-digit="1">1</button>
+          <button type="button" class="key-btn" data-digit="2">2</button>
+          <button type="button" class="key-btn" data-digit="3">3</button>
+          <button type="button" class="key-btn" data-digit="4">4</button>
+          <button type="button" class="key-btn" data-digit="5">5</button>
+          <button type="button" class="key-btn" data-digit="6">6</button>
+          <button type="button" class="key-btn" data-digit="7">7</button>
+          <button type="button" class="key-btn" data-digit="8">8</button>
+          <button type="button" class="key-btn" data-digit="9">9</button>
+          <button type="button" class="key-btn key-muted" data-action="clear">清空</button>
+          <button type="button" class="key-btn" data-digit="0">0</button>
+          <button type="button" class="key-btn key-muted" data-action="backspace" aria-label="退格">⌫</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 火漆印信封（真实 3:2 实体信封比例，火漆压在折翼尖端） -->
+    <section class="view-panel hidden" id="envelopeView">
+      <div class="envelope-stage">
+        <div class="envelope-heading">
+          <div class="envelope-meta hidden">
+            <span class="envelope-number" id="envNumber">No.1</span>
+            <span class="envelope-written" id="envWrittenDate">生日快乐</span>
+          </div>
+          <div class="envelope-recipient" id="envRecipient">No.1·生日快乐</div>
+          <div class="envelope-title hidden" id="envTitle"></div>
+        </div>
+
+        <div class="envelope-card" id="envelopeCard">
+          <!-- 如果之前已经拆过，信封角落保留上次盖好的淡红邮戳 -->
+          <div class="envelope-saved-stamp hidden" id="envelopeSavedStamp" aria-label="首次拆信邮戳">
+            <span class="mini-stamp-top">已拆封</span>
+            <span class="mini-stamp-date" id="envelopeSavedStampDate">2026.12.18</span>
+          </div>
+
+          <!-- 真实物理折纸层：两侧折页、底部折页、带纸影的顶部三角封口 -->
+          <div class="envelope-side-folds" aria-hidden="true"></div>
+          <div class="envelope-bottom-fold" aria-hidden="true"></div>
+          <div class="envelope-flap-wrap" aria-hidden="true">
+            <div class="envelope-flap"></div>
+          </div>
+          <div class="envelope-inner-border" aria-hidden="true"></div>
+
+          <!-- 压在信封三角折翼正尖端的玫瑰火漆 -->
+          <button type="button" class="wax-seal-btn" id="waxSealBtn" aria-label="轻触火漆印拆开信封">
+            <span class="wax-seal-pulse" aria-hidden="true"></span>
+            <span class="wax-seal-char" id="envSealChar" aria-hidden="true">
+              <img class="wax-seal-img" src="./assets/wax-seal-rose.png" alt="" />
+            </span>
+          </button>
+
+          <p class="envelope-sender" id="envSender">—— 你的小比</p>
+        </div>
+
+        <p class="envelope-hint" id="envHint">轻触火漆印，拆开听我念给你听</p>
+      </div>
+    </section>
+
+    <!-- 3. 展开的暖黄信纸 + 复古黑胶语音播放器 + 折叠彩蛋 + 足迹记录 -->
+    <section class="view-panel hidden" id="letterView">
+      <article class="letter-sheet" id="letterSheet">
+        <div class="sheet-corner-deco" aria-hidden="true"></div>
+
+        <!-- 信纸头部 + 红色拆信邮戳 -->
+        <header class="letter-header">
+          <div class="letter-head-left">
+            <div class="letter-kicker"><span id="sheetNumber">No.1</span><span class="sep">·</span><span id="sheetWrittenDate">生日快乐</span></div>
+            <h1 class="letter-title hidden" id="sheetTitle"></h1>
+          </div>
+
+          <!-- 暖心红泥邮戳 -->
+          <div class="postmark-stamp" id="postmarkStamp" aria-label="首次拆信邮戳">
+            <div class="postmark-waves" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="postmark-ring">
+              <span class="postmark-label">首次拆封</span>
+              <span class="postmark-date" id="stampDateText">2026.12.18</span>
+              <span class="postmark-time" id="stampTimeText">20:15 · 已签收</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- 复古黑胶暖心语音播放器 -->
+        <section class="player-card" id="playerCard" aria-label="语音播放器">
+          <div class="turntable-stage">
+            <div class="turntable-halo" aria-hidden="true"></div>
+            <div class="vinyl-disc" id="vinylDisc" aria-hidden="true">
+              <div class="vinyl-grooves"></div>
+              <div class="vinyl-sheen"></div>
+              <div class="vinyl-label"></div>
+              <div class="vinyl-spindle"></div>
+            </div>
+            <div class="tonearm" id="tonearm" aria-hidden="true">
+              <div class="tonearm-base"></div>
+              <div class="tonearm-rod"></div>
+              <div class="tonearm-head"></div>
+            </div>
+          </div>
+
+          <div class="player-status-row">
+            <div class="eq-bars" id="eqBars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="progress-wrap">
+            <input
+              type="range"
+              id="audioSeek"
+              class="audio-seek"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              aria-label="语音播放进度"
+            />
+            <div class="time-row">
+              <span id="currentTimeText">00:00</span>
+              <span id="durationTimeText">00:00</span>
+            </div>
+          </div>
+
+          <div class="player-controls">
+            <button type="button" class="ctrl-secondary" id="rewindBtn" aria-label="后退10秒">
+              <span>-10s</span>
+            </button>
+            <button type="button" class="ctrl-play" id="playPauseBtn" aria-label="播放或暂停语音">
+              <svg class="icon-play" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M8 5.5v13l11-6.5-11-6.5z"></path>
+              </svg>
+              <svg class="icon-pause hidden" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <rect x="6.5" y="5.5" width="4" height="13" rx="1.2"></rect>
+                <rect x="13.5" y="5.5" width="4" height="13" rx="1.2"></rect>
+              </svg>
+            </button>
+            <button type="button" class="ctrl-secondary" id="forwardBtn" aria-label="前进10秒">
+              <span>+10s</span>
+            </button>
+          </div>
+
+          <audio id="voiceAudio" preload="metadata" playsinline></audio>
+        </section>
+
+        <!-- 折叠照片与彩蛋文字区（默认收起，不剧透纸质手写信） -->
+        <section class="pocket-section hidden" id="easterEggSection">
+          <button
+            type="button"
+            class="pocket-toggle"
+            id="easterEggToggle"
+            aria-expanded="false"
+            aria-controls="easterEggBody"
+          >
+            <span class="pocket-ribbon" aria-hidden="true">✦</span>
+            <span class="pocket-label" id="easterEggBtnLabel">拆开夹在信封里的照片与悄悄话</span>
+            <svg class="pocket-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <div class="pocket-body hidden" id="easterEggBody">
+            <figure class="polaroid-card hidden" id="polaroidCard">
+              <span class="washi-tape washi-left" aria-hidden="true"></span>
+              <span class="washi-tape washi-right" aria-hidden="true"></span>
+              <div class="polaroid-frame">
+                <img id="polaroidImg" src="" alt="信封里的合影" loading="lazy" />
+              </div>
+              <figcaption class="polaroid-caption-row">
+                <span class="polaroid-caption" id="polaroidCaption"></span>
+                <span class="polaroid-date" id="polaroidDate"></span>
+              </figcaption>
+            </figure>
+
+            <div class="secret-note-card hidden" id="secretNoteCard">
+              <p class="secret-note-text" id="secretNoteText"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 拆信留存记录（云端永久保存每一次重温足迹） -->
+        <section class="footprint-section">
+          <button
+            type="button"
+            class="footprint-header"
+            id="footprintToggle"
+            aria-expanded="true"
+            aria-controls="footprintListWrap"
+          >
+            <div class="footprint-summary">
+              <span class="footprint-title">拆信留念足迹</span>
+              <span class="footprint-stats" id="footprintStats">共拆启 1 次 · 聆听 0 次</span>
+            </div>
+            <svg class="footprint-chevron open" id="footprintChevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <div class="footprint-list-wrap" id="footprintListWrap">
+            <ol class="footprint-list" id="footprintList"></ol>
+          </div>
+        </section>
+
+        <footer class="letter-footer">
+          <p class="letter-signature" id="sheetSender">—— 你的小比</p>
+        </footer>
+      </article>
+    </section>
+
+    <!-- 4. 有声信箱时光轴（全部信件收藏） -->
+    <section class="view-panel hidden" id="mailboxView">
+      <div class="mailbox-header-card">
+        <div class="mailbox-airmail-bar" aria-hidden="true"></div>
+        <svg class="mailbox-stamp-watermark" viewBox="0 0 64 74" fill="none" aria-hidden="true">
+          <rect x="4" y="4" width="56" height="66" rx="4" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 3" />
+          <rect x="10" y="10" width="44" height="54" rx="2" stroke="currentColor" stroke-width="1" opacity="0.65" />
+          <path d="M32 45 C32 45 20 37.5 20 29.5 C20 25.4 23.2 22.5 26.8 22.5 C29.2 22.5 31 23.8 32 25.6 C33 23.8 34.8 22.5 37.2 22.5 C40.8 22.5 44 25.4 44 29.5 C44 37.5 32 45 32 45 Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <p class="mailbox-kicker">OUR VOICE MAILBOX</p>
+        <h1 class="mailbox-title" id="mailboxViewTitle">给你的有声信箱</h1>
+        <div class="mailbox-metrics">
+          <div class="metric-item">
+            <span class="metric-value" id="metricOpened">0 / 0</span>
+            <span class="metric-label">已拆信件</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-list" id="mailboxList" aria-label="信件时光轴"></div>
+
+      <!-- 底部柔和手工装饰纹样（填补留白，保持无冗余文字） -->
+      <div class="mailbox-floor-ornament" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <svg viewBox="0 0 36 24" width="28" height="19" fill="none">
+          <rect x="2" y="3" width="32" height="18" rx="3" stroke="currentColor" stroke-width="1.3" />
+          <path d="M3 5 L18 14 L33 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="ornament-line"></span>
+      </div>
+    </section>
+  </main>
+
+  <!-- 底部轻量暖心提示 Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

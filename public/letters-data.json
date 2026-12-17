@@ -1,0 +1,31 @@
+{
+  "mailboxTitle": "给你的有声信箱",
+  "mailboxSubtitle": "",
+  "passcodeRequired": true,
+  "passcodeHint": "",
+  "passcodeLength": 4,
+  "passcodeSha256": "2ecefe59ab6ae4e734bb1adec3bbb706be8c6fae0b39500d05f7a6665ffa7390",
+  "defaultLetterId": "01",
+  "letters": [
+    {
+      "id": "01",
+      "numberLabel": "No.1",
+      "title": "",
+      "recipient": "",
+      "sender": "你的小比",
+      "writtenDate": "生日快乐",
+      "sealText": "rose",
+      "envelopeHint": "轻触火漆印，拆开听我念给你听",
+      "audioUrl": "./media/letter-01.wav",
+      "voiceNoteSubtitle": "",
+      "easterEgg": {
+        "buttonLabel": "拆开夹在信封里的照片与悄悄话",
+        "photoUrl": "./media/photo-01.svg",
+        "photoCaption": "",
+        "photoDate": "生日快乐",
+        "secretNote": "P.S. 写这封信的时候反复录了好几遍，怕念太快，又怕笑场。不管以后过了多久，只要想听我的声音，随时碰一下这张信纸，我一直都在。"
+      },
+      "hideContentUntilOpened": false
+    }
+  ]
+}
