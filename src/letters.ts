@@ -73,11 +73,10 @@ export const LETTERS: LetterConfig[] = [
     voiceNoteSubtitle: "",
     easterEgg: {
       buttonLabel: "拆开夹在信封里的照片与悄悄话",
-      photoUrl: "/media/photo-01.svg",
+      photoUrl: "/media/photo-01.jpg",
       photoCaption: "",
       photoDate: "生日快乐",
-      secretNote:
-        "P.S. 写这封信的时候反复录了好几遍，怕念太快，又怕笑场。不管以后过了多久，只要想听我的声音，随时碰一下这张信纸，我一直都在。",
+      secretNote: "准备念信的小比一枚",
     },
     hideContentUntilOpened: false,
   },
